@@ -47,6 +47,7 @@ calculate_hires <- function(fit_values,
 }
 
 #' @noRd
+#' @export
 calc_hires_no_convention <- function(fit_values,
                                      method,
                                      protein_length,
@@ -481,6 +482,7 @@ calc_hires_no_convention <- function(fit_values,
 }
 
 #' @noRd
+#' @export
 calc_hires_with_convention <- function(fit_values,
                                        method,
                                        protein_length,
@@ -768,7 +770,7 @@ calc_hires_with_convention <- function(fit_values,
 
   ## weighted by log10 rss
 
-  if(method == "weighted_by_rss"){
+  if(method == "weighted_by_log_rss"){
     ## CHECK
 
     hires_params_ <- lapply(seq(1:protein_length), function(v_pos){
